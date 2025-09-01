@@ -1,0 +1,4 @@
+Practica GIT
+
+comandos iniciales
+* git init: inicializa un repositorio
